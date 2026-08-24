@@ -1,3 +1,5 @@
+
+
 # Weather Regression MATLAB App
 
 This small MATLAB app fetches weather data (via OpenWeatherMap) or uses a built-in sample dataset, performs a linear regression of temperature vs time, and plots the result.
@@ -15,7 +17,7 @@ How to run
 1. Open MATLAB and add the folder to the path, or change folder to this project directory:
 
 ```matlab
-cd('c:\\Users\\ydebray\\Downloads\\MCP-test')
+cd('path/to/weather-app-with-MATLAB-MCP-Core-Server')
 ```
 
 2. Run the app by creating the app object:
@@ -32,4 +34,3 @@ Notes
 - This is a minimal example; extend it with more features (higher-order fits, selection of variables, error handling) as needed.
 
 <img width="1920" height="1008" alt="image" src="https://github.com/user-attachments/assets/697081a6-0bae-4080-b9ad-20e79020fca1" />
-
